@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-function useCustomPoiter(component) {
+function useCustomPointer(component) {
     const [position, setPosition] = useState({ x: 0, y: 0 });
 
     useEffect(() => {
@@ -27,4 +27,4 @@ function useCustomPoiter(component) {
     )
 }
 
-export default useCustomPoiter;
+export default useCustomPointer;

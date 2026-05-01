@@ -2,7 +2,9 @@ import useSwitch from "./useSwitch"
 
 import useDate from "./useDate"
 
-import useCustomPoiter from "./useCustomPointer";
+import useCustomPointer from "./useCustomPointer";
+
+import useKeyPress from "./useKeyPress";
 
 function App() {
 
@@ -11,7 +13,9 @@ function App() {
 
   const currentDate = useDate();
 
-  const costumPointer = useCustomPoiter("Ale");
+  const costumPointer = useCustomPointer("Ale");
+
+  const isEnterPressed = useKeyPress("Enter");
 
   return (
     <>
@@ -29,9 +33,14 @@ function App() {
         <h1>sposta il mause per vedere il cursore personalizzato</h1>
         {costumPointer}
       </div>
+
+      <div>
+        <h1>Tieni premuto "Enter" per provare il custom Hook</h1>
+        <p>{isEnterPressed ? "Enter Premuto" : "Aspettando Input..."}</p>
+      </div>
     </>
 
-  )
+  );
 }
 
 export default App
