@@ -1,6 +1,6 @@
-import useSwitch from "./useSwitch"
+import useSwitch from "./useSwitch";
 
-import useDate from "./useDate"
+import useDate from "./useDate";
 
 import useCustomPointer from "./useCustomPointer";
 
